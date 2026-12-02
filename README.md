@@ -226,8 +226,8 @@
 ### 📡  Latest Open Source PRs
 
 <!--START_SECTION:activity-->
-- 🔧 Opened [`awesome-dsh-plugin/awesome-dsh-plugin`](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/20086) — _Add YOMXXX/dsh-session-brief_
-- 🔧 Opened [`YOMXXX/dsh-session-brief`](https://github.com/YOMXXX/dsh-session-brief/pull/1) — _feat(client): Session Pulse dashboard with charts_
+- ✅ Merged [`awesome-dsh-plugin/awesome-dsh-plugin`](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/20086) — _Add YOMXXX/dsh-session-brief_
+- ✅ Merged [`YOMXXX/dsh-session-brief`](https://github.com/YOMXXX/dsh-session-brief/pull/1) — _feat(client): Session Pulse dashboard with charts_
 - ✅ Merged [`awesome-dsh-plugin/awesome-dsh-plugin`](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/19191) — _Add YOMXXX/dsh-output-budget_
 - 🔧 Opened [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2042) — _feat(panel): add keyword search to the skills list_
 - 🔧 Opened [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2041) — _feat(skill): replace same-name skill after confirmation on import_
