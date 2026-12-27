@@ -226,11 +226,11 @@
 ### 📡  Latest Open Source PRs
 
 <!--START_SECTION:activity-->
+- ✅ Merged [`YOMXXX/dsh-session-brief`](https://github.com/YOMXXX/dsh-session-brief/pull/2) — _feat: DSH 0.4.0-rc.1 compatibility (0.4.0)_
+- ✅ Merged [`YOMXXX/dsh-output-budget`](https://github.com/YOMXXX/dsh-output-budget/pull/1) — _feat: DSH 0.4.0-rc.1 compatibility (0.4.0)_
+- ✅ Merged [`YOMXXX/dsh-walkthrough`](https://github.com/YOMXXX/dsh-walkthrough/pull/1) — _feat: dsh-walkthrough 0.2.0 — auto prompt, visible proof, version comparison_
 - 🔧 Opened [`awesome-dsh-plugin/awesome-dsh-plugin`](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26895) — _Add YOMXXX/dsh-walkthrough_
 - 🔧 Opened [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2253) — _fix(l2): hard-cap scene META summary (keyword index, negation-safe)_
-- 🔧 Opened [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2198) — _fix(knowledge): align package entrypoints with tsdown .mjs output_
-- 🚫 Closed [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2197) — _fix(knowledge): send x-tdai-service-id from MCP client and log to stderr_
-- ✅ Merged [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory/pull/2105) — _fix(wiki): scan source extensions case-insensitively_
 <!--END_SECTION:activity-->
 
 <!-- ╭─────────────────────────────────────────────────────────────╮ -->
